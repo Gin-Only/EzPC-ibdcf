@@ -129,8 +129,11 @@ ibdcf/
 │   ├── okvs.cpp
 │   └── sgx_crypto.cpp
 ├── examples/          # 示例程序
+│   ├── extended_ibdcf_test.cpp
 │   ├── ibdcf_example.cpp
-│   └── okvs_example.cpp
+│   ├── rb_okvs_example.cpp
+│   ├── simple_psi_test.cpp
+│   └── structured_psi_example.cpp
 └── CMakeLists.txt     # CMake构建文件
 ```
 
